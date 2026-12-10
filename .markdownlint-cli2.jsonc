@@ -1,0 +1,22 @@
+{
+  // GitHub-flavored markdown baseline with targeted overrides.
+  // Each override exists because the default rule fights standards/ADR writing.
+  "config": {
+    "default": true,
+
+    // Line length — tables in standards files routinely exceed 80 cols.
+    "MD013": false,
+
+    // Duplicate headings — allow repeated section names under different parents
+    // (e.g. every standard has its own "Why"). Enforce uniqueness only among siblings.
+    "MD024": { "siblings_only": true },
+
+    // Inline HTML — permit <details>/<summary> and similar for collapsible sections.
+    "MD033": false
+  },
+  "globs": ["**/*.md"],
+  "ignores": [
+    "node_modules/**",
+    ".git/**"
+  ]
+}

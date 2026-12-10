@@ -4,22 +4,36 @@ Single source of truth for engineering standards across wow-two ecosystem develo
 
 ## Contents
 
-All standards live under `standards/`. Root is reserved for repo meta.
-
 - `standards/engineering/` — how code is built
-  - `shared/` · `backend/dotnet/` · `frontend/react/`
 - `standards/management/` — how work is organized
-  - `repo/issues/` · `repo/prs/` · `repo/milestones/` · `repo/projects/` · `repo/labels/`
 
-Empty scaffolds — standards land via issues and PRs.
+## Backlog
 
-## Linking from another repo
+### Foundation standards (priority)
 
-Reference the file, never copy its content:
+Establish v1 fundamentals across all 5 domains:
 
-```markdown
-See [engineering/shared/branching](https://github.com/wow-two/wow-two.standards/blob/main/standards/engineering/shared/branching.md).
-```
+- Backend
+- Frontend
+- Database
+- Deployment
+- UI design
+
+### Publishing mechanism (deferred)
+
+Tasks:
+
+- Define release versioning scheme — repo-wide tags (e.g., `wow-two-standards 1.3`), not per-standard
+- Reference format for consumers (e.g., `wow-two-standards 1.3 / dapper-standard, Specification.4`)
+- Auto-generated changelogs from git diff between releases
+- Version notification mechanism for downstream repos (subscribe → notified on bump)
+- Consumer linking guide — how to reference a standard from another repo
+- "Citing standards" section (verb `per`, link on standard name) — e.g., `Adds Dapper layer per [dapper-standard](url), Specification.3.`
+- `Owner` field for routing — introduced and managed by the publishing service; assigns teams/people per standard or domain
+
+### Repo housekeeping
+
+- Migrate existing standards (`issue-standard`, `pr-standard`, `branching-standard`, `commit-messages-standard`) to current `meta/standard-template.md`
 
 ## Contributing
 

@@ -2,24 +2,35 @@
 
 ## What this repo is
 
-The single source of truth for engineering standards across wow-two ecosystem development. Not teaching material — rules with inline rationale.
+Single source of truth for engineering standards across wow-two ecosystem development.
 
-## Layout
+## Lazy loading
 
-All standards live under `standards/`. Root is reserved for repo meta (README, CONTRIBUTING, LICENSE, future `scripts/`, `.github/`, etc.).
+- Do NOT pre-read or scan files at conversation start
+- Open a file only when the current task requires it
+- The pointers below are a **lookup table**, not a reading list
 
-- `standards/engineering/` — coding standards (`shared/`, `backend/dotnet/`, `frontend/react/`)
-- `standards/management/` — work organization standards (`repo/issues/`, `repo/prs/`, `repo/milestones/`, `repo/projects/`, `repo/labels/`)
+## Where to start
 
-**Invariant:** the `standards/` wrapper and its two immediate children (`engineering/`, `management/`) never move. All external references depend on these paths. Reorganize inside them, not around them.
+- [`sessions/session-standards.md`](./sessions/session-standards.md) — read first when resuming standards work; carries decisions locked, working principles, and the three-layer model in detail
+- [`standards/meta/standard-standard.md`](./standards/meta/standard-standard.md) — what every standard must contain
+- [`standards/meta/standard-template.md`](./standards/meta/standard-template.md) — paste-and-replace skeleton for new standards
 
-Placement depth = scope depth. Universal rules live in `standards/engineering/shared/`. Stack-specific rules live one level deeper.
+## Repo layout
+
+- `standards/engineering/` — how code is built
+- `standards/management/` — how work is organized
+- `standards/meta/` — how to write a standard
+
+Domain folders may nest (e.g. `standards/management/repo/issues/`).
 
 ## When working here
 
-- **Rule first, `**Why:**` second.** No tutorials. Every rule must be verifiable.
-- **Inline rationale, not a separate ADR log.** The file that states the rule also holds the reasoning. When a rule reverses, update the file and note the change inline — git log is the audit trail.
+- **Three layers in every standard.** Subject Philosophy (intent) · Standard Specification (verifiable rules with RFC 2119 keywords) · Standard Decision Record (per-rule rationale). All in the same file.
+- **No tutorials** — link to `wow-two-kb` for context.
 - **Cross-reference, don't duplicate.** If a rule lives in another standard, link it.
+- **Verifiable rules only** — aspirational rules get cut.
+- **One standard per file.**
 
 ## When working in OTHER wow-two repos
 
@@ -28,4 +39,4 @@ Placement depth = scope depth. Universal rules live in `standards/engineering/sh
 
 ## Commit style
 
-Conventional Commits. `docs:`, `chore:` only — this repo ships no code.
+Conventional Commits. See [`CONTRIBUTING.md`](./CONTRIBUTING.md#commit-style) for this repo's prefix rules.
