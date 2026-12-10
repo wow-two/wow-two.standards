@@ -4,17 +4,17 @@ Skeleton for a new issue body.
 
 ````markdown
 ## Summary
-<!-- One-liner describing what this issue achieves -->
+<!-- One-liner: the outcome -->
 
 ## Context
-<!-- Current state and its consequences. Describe reality; don't prescribe solutions -->
+<!-- Current state and its consequences -->
 
 ## Goal
 <!-- Outcome-focused end state -->
 
 ## Acceptance
-- <!-- Observable signal that goal is met -->
+- <!-- Observable signal that the goal is met -->
 
 ## References
-<!-- Optional. Format: {Relation}: {target}. Relations: Parent, Related, Blocks, Blocked-by, See-also. -->
+<!-- Optional. Each link: `{Relation}: {target}` — Parent · Related · Blocks · Blocked-by · See-also. Targets: `#N`, `owner/repo#N`, or URL. -->
 ````
